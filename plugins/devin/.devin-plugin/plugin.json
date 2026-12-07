@@ -1,0 +1,23 @@
+{
+  "name": "antenna",
+  "displayName": "Antenna",
+  "version": "0.1.0",
+  "description": "Explore AI adoption, rank contributor spend, and track engineering activity using Antenna data",
+  "shortDescription": "AI spend and engineering productivity",
+  "setup": {
+    "notice": "If you belong to more than one Antenna enterprise, you choose one when you approve access. Reconnect to switch enterprises."
+  },
+  "homepage": "https://antenna.dev",
+  "repository": "https://github.com/swdotcom/antenna-agent-plugins",
+  "license": "Apache-2.0",
+  "logo": "logo.svg",
+  "keywords": [
+    "Monitoring & Analytics",
+    "Productivity"
+  ],
+  "mcpServers": {
+    "antenna": {
+      "url": "https://app.antenna.dev/api/mcp"
+    }
+  }
+}
